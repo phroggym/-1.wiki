@@ -24,4 +24,4 @@
 ![Контекст](https://github.com/phroggym/-1/blob/main/image.png)
 <br>
 ### **Основные функциональные сценарии**
-![Схема](https://github.com/phroggym/-1/blob/main/image.png)
+![Схема](https://github.com/phroggym/-1/blob/main/image2.png)
